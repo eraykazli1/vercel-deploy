@@ -1,0 +1,18 @@
+{
+  "name": "kaliversee-online",
+  "version": "1.0.0",
+  "description": "Dijital Pazarlama Ajansı - kaliversee.online",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "dijital pazarlama",
+    "seo",
+    "google ads",
+    "web tasarım"
+  ],
+  "author": "kaliversee.online",
+  "license": "MIT"
+}
